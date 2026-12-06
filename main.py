@@ -8,6 +8,11 @@ Writes a single Indonesian recipe as UTF-8 text to /output/entry.txt
 import os
 from pathlib import Path
 
+# The cook runs in three stages: first the spice paste is fried until
+# fragrant, then the beef simmers for hours in coconut milk until the
+# milk splits and its oil rises, and finally that oil fries the meat
+# down until it turns dark and nearly dry.
+
 RECIPE = """RENDANG DAGING SAPI — Minangkabau, serves 6
 Beef slow-cooked in spiced coconut milk until dark, almost black. Tender, smoky, slow heat that lingers.
 
